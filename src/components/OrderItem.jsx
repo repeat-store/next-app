@@ -39,7 +39,7 @@ function OrderItem({ order }) {
   const style = statusStyles[translatedStatus] || {};
 
   const orderNumber = order.orderNumber || "";
-  const phone = orderNumber.startsWith("L") ? "966575248673" : "966575248673";
+  const phone = orderNumber.startsWith("L") ? "249115982710" : "249115982710";
 
   const message = `مرحباً، لدي استفسار عن الطلب التالي:\n\nرقم الطلب: ${order.orderNumber}\nالمنتج: ${order.name}\nالقيمة: ${order.value}\nالكمية: ${order.quantity}\nالمبلغ المدفوع: ${order.price} جنيه\nتاريخ الطلب: ${order.date}\nالحالة: ${translatedStatus}`;
   const whatsappUrl = `https://wa.me/${phone}?text=${encodeURIComponent(
